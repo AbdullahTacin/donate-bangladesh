@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="lexend min-h-screen flex flex-col">
+
+    <header class="pt-6 pb-16 bg-[#F9F7F3]">
+
+        <nav class="flex justify-between px-6 container mx-auto">
+            <button id="home-btn" class="btn btn-lg bg-[#B4F461]">Home</button>
+
+            <div class="hidden md:block">
+                <div class="flex items-center space-x-2">
+                    <img src="assets/logo.png" alt="donation logo">
+                    <h1 class="font-semibold text-2xl">Donate Bangladesh</h1>
+                </div>
+            </div>
+
+            <div class="flex items-center space-x-2">
+                <img src="assets/coin.png" alt="">
+                <h2 class="font-medium text-2xl text-[#111111]/70"><span>5500</span> BDT</h2>
+            </div>
+        </nav>
+
+    </header>
+
+
+    <main class="my-20 container mx-auto space-y-8 flex-1">
+
+        <section>
+
+            <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                <input type="radio" name="my-accordion-2" checked="checked" />
+                <div class="collapse-title font-semibold">How do I create an account?</div>
+                <div class="collapse-content text-sm">Click the "Sign Up" button in the top right corner and follow the
+                    registration process.</div>
+            </div>
+            <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                <input type="radio" name="my-accordion-2" />
+                <div class="collapse-title font-semibold">I forgot my password. What should I do?</div>
+                <div class="collapse-content text-sm">Click on "Forgot Password" on the login page and follow the
+                    instructions sent to your email.</div>
+            </div>
+            <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                <input type="radio" name="my-accordion-2" />
+                <div class="collapse-title font-semibold">How do I update my profile information?</div>
+                <div class="collapse-content text-sm">Go to "My Account" settings and select "Edit Profile" to make
+                    changes.</div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="bg-[#F9F7F3] h-40">
+
+    </footer>
+
+    <script src="js/blog.js"></script>
+</body>
+
+</html>
