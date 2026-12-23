@@ -17,9 +17,11 @@
         <nav class="flex justify-between px-6 container mx-auto">
             <button class="btn btn-lg bg-[#B4F461]">Blog</button>
 
-            <div class="flex items-center space-x-2">
-                <img src="assets/logo.png" alt="donation logo">
-                <h1 class="font-semibold text-2xl">Donate Bangladesh</h1>
+            <div class="hidden md:block">
+                <div class="flex items-center space-x-2">
+                    <img src="assets/logo.png" alt="donation logo">
+                    <h1 class="font-semibold text-2xl">Donate Bangladesh</h1>
+                </div>
             </div>
 
             <div class="flex items-center space-x-2">
@@ -30,11 +32,150 @@
 
     </header>
 
-    <main class="container mx-auto">
+    <main class="my-20 container mx-auto space-y-8">
+
+        <div class="flex justify-center gap-4">
+            <button class="btn btn-md lg:btn-xl">Donation</button>
+            <button class="btn btn-md lg:btn-xl">History</button>
+        </div>
+
+        <section class="max-w-285 mx-auto space-y-8">
+
+            <div class="card bg-base-100 w-full shadow-sm border border-base-200
+            flex flex-col md:flex-row items-center p-3 md:p-4 gap-4">
+
+                <!-- Image Section -->
+                <figure class="w-full md:w-1/2">
+                    <img src="assets/noakhali.png" alt="Flood rescue in Noakhali"
+                        class="rounded-xl w-full h-64 md:h-80 object-cover" />
+                </figure>
+
+                <!-- Content Section -->
+                <div class="card-body w-full md:w-1/2 p-2 md:p-3">
+
+                    <!-- Donation Amount -->
+                    <div class="badge badge-lg bg-base-200 border-none py-5 gap-2">
+                        <img src="assets/coin.png" alt=""> <span>0</span>BDT
+                    </div>
+
+                    <h2 class="card-title text-lg font-bold">
+                        Donate for Flood at Noakhali, Bangladesh
+                    </h2>
+
+                    <p class="text-sm leading-relaxed text-base-content/70">
+                        The recent floods in Noakhali have caused significant damage
+                        to homes and infrastructure. Your donation will help provide
+                        essential supplies to those affected by this disaster.
+                        Every contribution, big or small, makes a difference.
+                        Please join us in supporting the relief efforts and making
+                        a positive impact on the lives of those in need.
+                    </p>
+
+                    <!-- Donation Input -->
+                    <input type="text" placeholder="Write Donation Amount" class="input input-bordered w-full mt-2" />
+
+                    <!-- Donate Button -->
+                    <div class="card-actions w-full">
+                        <button class="btn w-full bg-lime-300 hover:bg-lime-400
+                           text-black border-none font-bold">
+                            Donate Now
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- // new card -->
+
+            <div class="card bg-base-100 w-full shadow-sm border border-base-200
+            flex flex-col md:flex-row items-center p-3 md:p-4 gap-4">
+
+                <!-- Image Section -->
+                <figure class="w-full md:w-1/2">
+                    <img src="assets/feni.png" alt="Flood rescue in Noakhali"
+                        class="rounded-xl w-full h-64 md:h-80 object-cover" />
+                </figure>
+
+                <!-- Content Section -->
+                <div class="card-body w-full md:w-1/2 p-2 md:p-3">
+
+                    <!-- Donation Amount -->
+                    <div class="badge badge-lg bg-base-200 border-none py-5 gap-2">
+                        <img src="assets/coin.png" alt=""> <span>600</span>BDT
+                    </div>
+
+                    <h2 class="card-title text-lg font-bold">
+                        Donate for Flood Relief in Feni,Bangladesh
+                    </h2>
+
+                    <p class="text-sm leading-relaxed text-base-content/70">
+                        The recent floods in Feni have devastated local communities, leading to severe disruption and loss. Your generous donation will help provide immediate aid, including food, clean water, and medical supplies, to those affected by this calamity. Together, we can offer crucial support and help rebuild lives in the aftermath of this disaster. Every contribution counts towards making a real difference. Please consider donating today to assist those in urgent need.
+                    </p>
+
+                    <!-- Donation Input -->
+                    <input type="text" placeholder="Write Donation Amount" class="input input-bordered w-full mt-2" />
+
+                    <!-- Donate Button -->
+                    <div class="card-actions w-full">
+                        <button class="btn w-full bg-lime-300 hover:bg-lime-400
+                           text-black border-none font-bold">
+                            Donate Now
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- // new card -->
+
+            <div class="card bg-base-100 w-full shadow-sm border border-base-200
+            flex flex-col md:flex-row items-center p-3 md:p-4 gap-4">
+
+                <!-- Image Section -->
+                <figure class="w-full md:w-1/2">
+                    <img src="assets/quota-protest.png" alt="Flood rescue in Noakhali"
+                        class="rounded-xl w-full h-64 md:h-80 object-cover" />
+                </figure>
+
+                <!-- Content Section -->
+                <div class="card-body w-full md:w-1/2 p-2 md:p-3">
+
+                    <!-- Donation Amount -->
+                    <div class="badge badge-lg bg-base-200 border-none py-5 gap-2">
+                        <img src="assets/coin.png" alt=""> <span>2400</span>BDT
+                    </div>
+
+                    <h2 class="card-title text-lg font-bold">
+                        Aid for Injured in the Quota Movement
+                    </h2>
+
+                    <p class="text-sm leading-relaxed text-base-content/70">
+                        The recent Quota movement has resulted in numerous injuries and significant hardship for many individuals. Your support is crucial in providing medical assistance, rehabilitation, and necessary supplies to those affected. By contributing, you help ensure that injured individuals receive the care and support they need during this challenging time. Every donation plays a vital role in alleviating their suffering and aiding in their recovery. Please consider making a donation to support these brave individuals in their time of need.
+                    </p>
+
+                    <!-- Donation Input -->
+                    <input type="text" placeholder="Write Donation Amount" class="input input-bordered w-full mt-2" />
+
+                    <!-- Donate Button -->
+                    <div class="card-actions w-full">
+                        <button class="btn w-full bg-lime-300 hover:bg-lime-400
+                           text-black border-none font-bold">
+                            Donate Now
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <section class="max-w-285 mx-auto space-y-6">
+
+        </section>
 
     </main>
 
-    <footer>
+    <footer class="bg-[#F9F7F3] h-40">
 
     </footer>
 
