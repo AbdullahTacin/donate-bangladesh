@@ -10,36 +10,41 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
-<body class="lexend">
+<body class="lexend min-h-screen flex flex-col">
 
-    <header class="pt-6 pb-16 bg-[#F9F7F3]">
+    <header class="sticky top-0 z-50">
 
-        <nav class="flex justify-between px-6 container mx-auto">
-            <button id="blog-btn" class="btn btn-lg bg-[#B4F461]">Blog</button>
+        <div class="pt-6 pb-16 bg-[#F9F7F3]">
 
-            <div class="hidden md:block">
-                <div class="flex items-center space-x-2">
-                    <img src="assets/logo.png" alt="donation logo">
-                    <h1 class="font-semibold text-2xl">Donate Bangladesh</h1>
+            <nav class="flex justify-between px-6 container mx-auto">
+                <button id="blog-btn" class="btn btn-lg bg-[#B4F461]">Blog</button>
+
+                <div class="hidden md:block">
+                    <div class="flex items-center space-x-2">
+                        <img src="assets/logo.png" alt="donation logo">
+                        <h1 class="font-semibold text-2xl">Donate Bangladesh</h1>
+                    </div>
                 </div>
-            </div>
 
-            <div class="flex items-center space-x-2">
-                <img src="assets/coin.png" alt="">
-                <h2 class="font-medium text-2xl text-[#111111]/70"><span>5500</span> BDT</h2>
-            </div>
-        </nav>
+                <div class="flex items-center space-x-2">
+                    <img src="assets/coin.png" alt="">
+                    <h2 class="font-medium text-2xl text-[#111111]/70"><span>5500</span> BDT</h2>
+                </div>
+            </nav>
+
+        </div>
+
+
+        <div class="flex justify-center gap-4 pt-10 pb-8 bg-white/70 backdrop-blur-md">
+            <button id="donation-btn" class="btn btn-md lg:btn-xl bg-[#B4F461]">Donation</button>
+            <button id="history-btn" class="btn btn-md lg:btn-xl">History</button>
+        </div>
 
     </header>
 
-    <main class="my-20 container mx-auto space-y-8">
+    <main class="mb-20 container mx-auto space-y-8 flex-1">
 
-        <div class="flex justify-center gap-4">
-            <button class="btn btn-md lg:btn-xl">Donation</button>
-            <button class="btn btn-md lg:btn-xl">History</button>
-        </div>
-
-        <section class="max-w-285 mx-auto space-y-8">
+        <section id="donation-section" class="max-w-285 mx-auto space-y-8">
 
             <div class="card bg-base-100 w-full shadow-sm border border-base-200
             flex flex-col md:flex-row items-center p-3 md:p-4 gap-4">
@@ -178,7 +183,7 @@
 
         </section>
 
-        <section class="max-w-285 mx-auto space-y-6">
+        <section id="history-section" class="hidden max-w-285 mx-auto space-y-6">
 
         </section>
 
