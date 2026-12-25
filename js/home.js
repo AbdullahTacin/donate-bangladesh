@@ -1,18 +1,46 @@
-document.getElementById('blog-btn').addEventListener('click', function(){
+document.getElementById('blog-btn').addEventListener('click', function () {
 
     window.location.href = "blog.html";
 })
 
 
-document.getElementById('donation-btn').addEventListener('click', function(){
+document.getElementById('donation-btn').addEventListener('click', function () {
 
     display('donation-section');
     btnBgColor('donation-btn');
 })
 
 
-document.getElementById('history-btn').addEventListener('click', function(){
+document.getElementById('history-btn').addEventListener('click', function () {
 
     display('history-section');
     btnBgColor('history-btn');
+})
+
+
+//noakhali donation
+
+document.getElementById('btn-noakhali-donation').addEventListener('click', function () {
+
+    const inputAmount = getInputValue('input-amount-noakhali');
+
+    updateMainBalance(inputAmount);
+    updateDonationBalance("noakhali-donated-amount", inputAmount);
+
+
+    const div = document.createElement('div');
+
+    div.innerHTML = `
+    
+           <div class="p-8 rounded-2xl border border-black/10">
+                <h2 class="font-bold text-xl">${inputAmount} Taka is Donated for Flood at Noakhali, Bangladesh</h2>
+                <div class="font-light text-[#111111]/70">${new Date()}</div>
+            </div>
+
+        `;
+    document.getElementById('history-section').appendChild(div);
+
+    //modal update
+
+    document.getElementById('modal-amount').innerText = inputAmount;
 })

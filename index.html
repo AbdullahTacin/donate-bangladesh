@@ -28,7 +28,7 @@
 
                 <div class="flex items-center space-x-2">
                     <img src="assets/coin.png" alt="">
-                    <h2 class="font-medium text-2xl text-[#111111]/70"><span>5500</span> BDT</h2>
+                    <h2 class="font-medium text-2xl text-[#111111]/70"><span id="balance">5500</span> BDT</h2>
                 </div>
             </nav>
 
@@ -44,7 +44,7 @@
 
     <main class="mb-20 container mx-auto space-y-8 flex-1">
 
-        <section id="donation-section" class="max-w-285 mx-auto space-y-8">
+        <section id="donation-section" class="max-w-285 mx-auto space-y-8 px-5 md:p-0">
 
             <div class="card bg-base-100 w-full shadow-sm border border-base-200
             flex flex-col md:flex-row items-center p-3 md:p-4 gap-4">
@@ -60,7 +60,7 @@
 
                     <!-- Donation Amount -->
                     <div class="badge badge-lg bg-base-200 border-none py-5 gap-2">
-                        <img src="assets/coin.png" alt=""> <span>0</span>BDT
+                        <img src="assets/coin.png" alt=""> <span id="noakhali-donated-amount">0</span>BDT
                     </div>
 
                     <h2 class="card-title text-lg font-bold">
@@ -77,10 +77,11 @@
                     </p>
 
                     <!-- Donation Input -->
-                    <input type="text" placeholder="Write Donation Amount" class="input input-bordered w-full mt-2" />
+                    <input id="input-amount-noakhali" type="text" placeholder="Write Donation Amount"
+                        class="input input-bordered w-full mt-2" />
 
                     <!-- Donate Button -->
-                    <div class="card-actions w-full">
+                    <div id="btn-noakhali-donation" onclick="my_modal_1.showModal()" class="card-actions w-full">
                         <button class="btn w-full bg-lime-300 hover:bg-lime-400
                            text-black border-none font-bold">
                             Donate Now
@@ -183,7 +184,29 @@
 
         </section>
 
-        <section id="history-section" class="hidden max-w-285 mx-auto space-y-6">
+        <!-- modal from here -->
+
+        <dialog id="my_modal_1" class="modal">
+            <div class="modal-box text-center">
+                <h3 class="text-lg font-bold">Congrates!</h3>
+                <div class="flex justify-center items-center gap-1">
+                    <span id="modal-amount" class="text-lg font-bold"></span> <img src="assets/coin.png" alt="coin">
+                </div>
+                <p class="py-4">You Have Donated for Humankind</p>
+                <h3 class="text-lg font-bold">Successfully</h3>
+                <div class="modal-action justify-center">
+                    <form method="dialog">
+                        <!-- if there is a button in form, it will close the modal -->
+                        <button class="btn">Close Confirmation</button>
+                    </form>
+                </div>
+            </div>
+        </dialog>
+
+        <!-- modal end -->
+
+        <section id="history-section" class="hidden max-w-285 mx-auto space-y-6 px-5 md:p-0">
+
 
         </section>
 
