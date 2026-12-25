@@ -31,15 +31,20 @@ function getInputValue(id) {
     return parseFloat(value);
 }
 
-function updateMainBalance(inputamount){
+function updateMainBalance(inputamount) {
 
     const mainBalance = getTextFromElement('balance');
+
+    if (mainBalance < inputamount) {
+        return -1;
+    }
+
     const updateBalance = mainBalance - inputamount;
 
     document.getElementById('balance').innerText = updateBalance;
 }
 
-function updateDonationBalance(id,inputamount){
+function updateDonationBalance(id, inputamount) {
 
     const donatedAmount = getTextFromElement(id);
 
@@ -47,3 +52,4 @@ function updateDonationBalance(id,inputamount){
 
     document.getElementById(id).innerText = updateBalance;
 }
+

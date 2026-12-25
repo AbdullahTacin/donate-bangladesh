@@ -24,6 +24,18 @@ document.getElementById('btn-noakhali-donation').addEventListener('click', funct
 
     const inputAmount = getInputValue('input-amount-noakhali');
 
+    if (isNaN(inputAmount) || parseFloat(inputAmount) <= 0) {
+        
+        alert('Failed');
+        return;
+    }
+
+      if (updateMainBalance(inputAmount) === -1) {
+        
+        alert('Failed');
+        return;
+    }
+
     updateMainBalance(inputAmount);
     updateDonationBalance("noakhali-donated-amount", inputAmount);
 
@@ -51,6 +63,18 @@ document.getElementById('btn-feni-donation').addEventListener('click', function 
 
     const inputAmount = getInputValue('input-amount-feni');
 
+    if (isNaN(inputAmount) || parseFloat(inputAmount) <= 0) {
+        
+        alert('Failed');
+        return;
+    }
+
+      if (updateMainBalance(inputAmount) === -1) {
+        
+        alert('Failed');
+        return;
+    }
+
     updateMainBalance(inputAmount);
     updateDonationBalance("feni-donated-amount", inputAmount);
 
@@ -77,6 +101,18 @@ document.getElementById('btn-feni-donation').addEventListener('click', function 
 document.getElementById('btn-quota-donation').addEventListener('click', function () {
 
     const inputAmount = getInputValue('input-amount-quota');
+
+    if (isNaN(inputAmount) || parseFloat(inputAmount) <= 0) {
+        
+        alert('Failed');
+        return;
+    }
+
+      if (updateMainBalance(inputAmount) === -1) {
+        
+        alert('Failed');
+        return;
+    }
 
     updateMainBalance(inputAmount);
     updateDonationBalance("quota-donated-amount", inputAmount);
