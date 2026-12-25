@@ -44,3 +44,58 @@ document.getElementById('btn-noakhali-donation').addEventListener('click', funct
 
     document.getElementById('modal-amount').innerText = inputAmount;
 })
+
+//feni donation
+
+document.getElementById('btn-feni-donation').addEventListener('click', function () {
+
+    const inputAmount = getInputValue('input-amount-feni');
+
+    updateMainBalance(inputAmount);
+    updateDonationBalance("feni-donated-amount", inputAmount);
+
+
+    const div = document.createElement('div');
+
+    div.innerHTML = `
+    
+           <div class="p-8 rounded-2xl border border-black/10">
+                <h2 class="font-bold text-xl">${inputAmount} Taka is Donated for Flood Relief in Feni, Bangladesh</h2>
+                <div class="font-light text-[#111111]/70">${new Date()}</div>
+            </div>
+
+        `;
+    document.getElementById('history-section').appendChild(div);
+
+    //modal update
+
+    document.getElementById('modal-amount').innerText = inputAmount;
+})
+
+// quota donation
+
+document.getElementById('btn-quota-donation').addEventListener('click', function () {
+
+    const inputAmount = getInputValue('input-amount-quota');
+
+    updateMainBalance(inputAmount);
+    updateDonationBalance("quota-donated-amount", inputAmount);
+
+
+    const div = document.createElement('div');
+
+    div.innerHTML = `
+    
+           <div class="p-8 rounded-2xl border border-black/10">
+                <h2 class="font-bold text-xl">${inputAmount} Taka is Donated for Injured in the Quota Movement, Bangladesh</h2>
+                <div class="font-light text-[#111111]/70">${new Date()}</div>
+            </div>
+
+        `;
+    document.getElementById('history-section').appendChild(div);
+
+    //modal update
+
+    document.getElementById('modal-amount').innerText = inputAmount;
+})
+
