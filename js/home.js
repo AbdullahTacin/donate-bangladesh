@@ -36,7 +36,8 @@ document.getElementById('btn-noakhali-donation').addEventListener('click', funct
         return;
     }
 
-    updateMainBalance(inputAmount);
+    // updateMainBalance(inputAmount); no need... validation ar somy run hya jasse vul hyle return kore, na hole condition ta akbar run hosse mane amar function ta choltase. so ak dhil a 2 pakhi...
+
     updateDonationBalance("noakhali-donated-amount", inputAmount);
 
 
@@ -55,6 +56,7 @@ document.getElementById('btn-noakhali-donation').addEventListener('click', funct
     //modal update
 
     document.getElementById('modal-amount').innerText = inputAmount;
+    my_modal_1.showModal();
 })
 
 //feni donation
@@ -75,7 +77,7 @@ document.getElementById('btn-feni-donation').addEventListener('click', function 
         return;
     }
 
-    updateMainBalance(inputAmount);
+    // updateMainBalance(inputAmount);
     updateDonationBalance("feni-donated-amount", inputAmount);
 
 
@@ -94,6 +96,7 @@ document.getElementById('btn-feni-donation').addEventListener('click', function 
     //modal update
 
     document.getElementById('modal-amount').innerText = inputAmount;
+    my_modal_1.showModal();
 })
 
 // quota donation
@@ -114,7 +117,7 @@ document.getElementById('btn-quota-donation').addEventListener('click', function
         return;
     }
 
-    updateMainBalance(inputAmount);
+    // updateMainBalance(inputAmount);
     updateDonationBalance("quota-donated-amount", inputAmount);
 
 
@@ -133,5 +136,6 @@ document.getElementById('btn-quota-donation').addEventListener('click', function
     //modal update
 
     document.getElementById('modal-amount').innerText = inputAmount;
+    my_modal_1.showModal();
 })
 
